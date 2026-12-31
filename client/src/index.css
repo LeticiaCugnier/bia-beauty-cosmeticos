@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+}
+
+:root {
+  --background: oklch(0.98 0.009 8);
+  --foreground: oklch(0.27 0.034 352);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.27 0.034 352);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.27 0.034 352);
+  --primary: oklch(0.52 0.14 356);
+  --primary-foreground: oklch(0.99 0.005 8);
+  --secondary: oklch(0.95 0.029 8);
+  --secondary-foreground: oklch(0.37 0.07 352);
+  --muted: oklch(0.96 0.011 8);
+  --muted-foreground: oklch(0.54 0.034 352);
+  --accent: oklch(0.92 0.045 4);
+  --accent-foreground: oklch(0.39 0.09 352);
+  --destructive: oklch(0.57 0.2 25);
+  --border: oklch(0.9 0.018 7);
+  --input: oklch(0.9 0.018 7);
+  --ring: oklch(0.52 0.14 356);
+  --radius: 0.95rem;
+  --sidebar: oklch(0.99 0.006 8);
+  --sidebar-foreground: oklch(0.34 0.04 352);
+  --sidebar-primary: oklch(0.52 0.14 356);
+  --sidebar-primary-foreground: oklch(0.99 0.005 8);
+  --sidebar-accent: oklch(0.95 0.03 8);
+  --sidebar-accent-foreground: oklch(0.42 0.1 352);
+  --sidebar-border: oklch(0.91 0.017 7);
+  --sidebar-ring: oklch(0.52 0.14 356);
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground antialiased; }
+  button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+}
+
+@layer utilities {
+  .font-display { font-family: var(--font-display); }
+  .card-soft { box-shadow: 0 14px 42px rgba(99, 51, 68, 0.07); }
+  .text-balance { text-wrap: balance; }
+  .surface-grid { background-image: linear-gradient(rgba(182, 83, 120, 0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(182, 83, 120, 0.045) 1px, transparent 1px); background-size: 24px 24px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .enter-soft { animation: enter-soft 260ms cubic-bezier(0.23, 1, 0.32, 1) both; }
+  .success-reset-toast__icon { animation: success-toast-pop 420ms cubic-bezier(0.23, 1, 0.32, 1) both; }
+  @keyframes enter-soft { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes success-toast-pop { 0% { opacity: 0; transform: scale(0.72) rotate(-10deg); } 65% { opacity: 1; transform: scale(1.08) rotate(2deg); } 100% { opacity: 1; transform: scale(1) rotate(0); } }
+}

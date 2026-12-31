@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <meta name="theme-color" content="#b65378" />
+    <title>Bia Beauty — Gestão</title>
+<link rel="icon" type="image/png" href="/api/brand/logo?brand=v2" />
+  <link rel="apple-touch-icon" href="/api/brand/logo?brand=v2" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <style>
+      .app-preloader{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fffafb;color:#65364a;font-family:Arial,sans-serif;text-align:center}
+      .app-preloader__mark{width:64px;height:64px;display:grid;place-items:center;border-radius:20px;background:#f7dce4;color:#b65378;font:600 28px Georgia,serif;box-shadow:0 12px 30px rgba(115,54,77,.08)}
+      .app-preloader__eyebrow{margin:22px 0 0;color:#b65378;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+      .app-preloader__text{margin:10px 0 0;color:#967381;font-size:14px}
+    </style>
+    <div id="root">
+      <div class="app-preloader" role="status" aria-live="polite">
+        <div class="app-preloader__mark">B</div>
+        <p class="app-preloader__eyebrow">Bia Beauty</p>
+        <p class="app-preloader__text">Carregando sua gestão...</p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script defer src="%VITE_ANALYTICS_ENDPOINT%/umami" data-website-id="%VITE_ANALYTICS_WEBSITE_ID%"></script>
+  </body>
+</html>

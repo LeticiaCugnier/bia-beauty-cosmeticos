@@ -1,0 +1,76 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1788088880185,
+      "tag": "0000_pale_hairball",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1788089116790,
+      "tag": "0001_tense_hemingway",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1788139768948,
+      "tag": "0002_useful_captain_cross",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1788140373768,
+      "tag": "0003_mute_exodus",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1788140806585,
+      "tag": "0004_amazing_shaman",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1788141314625,
+      "tag": "0005_crazy_gargoyle",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1788187294061,
+      "tag": "0006_supreme_sheva_callister",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1788440614383,
+      "tag": "0007_giant_morbius",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "5",
+      "when": 1788535756780,
+      "tag": "0008_smart_cannonball",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "5",
+      "when": 1788886853230,
+      "tag": "0009_chubby_apocalypse",
+      "breakpoints": true
+    }
+  ]
+}

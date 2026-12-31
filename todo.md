@@ -1,0 +1,203 @@
+# Projeto Bia Beauty — TODO
+
+- [x] Aplicar a identidade visual Bia Beauty, incluindo logo, paleta rosa e tipografia elegante no sistema.
+- [x] Definir e migrar o esquema de dados para categorias, produtos, clientes, fornecedores, estoque, vendas e pedidos.
+- [x] Configurar os perfis Administrador e Vendedor com permissões coerentes no servidor e na interface.
+- [x] Criar painel inicial com indicadores de vendas, pedidos em andamento e alertas de estoque baixo.
+- [x] Criar cadastro e consulta de categorias e produtos cosméticos, incluindo preço de venda, custo e estoque mínimo.
+- [x] Implementar movimentações de estoque auditáveis para entradas, saídas, ajustes e recebimentos.
+- [x] Implementar registro de vendas com itens, cliente, vendedor, forma de pagamento e baixa automática de estoque.
+- [x] Criar gestão de pedidos de clientes com responsáveis vendedores, itens, valores e acompanhamento de status.
+- [x] Criar gestão de pedidos de compra para fornecedores com itens, custos, status e recebimento para reposição automática do estoque.
+- [x] Criar telas responsivas com estados de carregamento, vazio, sucesso e erro para os fluxos principais.
+- [x] Adicionar testes automatizados para regras de permissões, venda e movimentação de estoque.
+- [x] Validar visualmente os fluxos principais e preparar a primeira entrega do sistema.
+- [x] Adicionar estados de erro visíveis e acionáveis nas telas de painel, produtos, estoque, vendas, pedidos de clientes e compras.
+- [x] Criar testes automatizados dos fluxos de venda, ajuste de estoque e recebimento de pedidos de compra.
+- [x] Validar visualmente as telas autenticadas do painel, produtos, estoque, vendas, pedidos de clientes e compras.
+- [x] Adiar a atualização do login da vendedora Bianca Paiva para `bianca.paiva` até a ativação do login por ID.
+- [x] Adiar o cadastro de usuários com login por ID e senha provisória até a retomada da autenticação local.
+- [x] Adiar a atualização do login da vendedora Bianca Paiva para o ID `bianca.paiva` até a retomada da autenticação local.
+- [x] Manter a validação de segundo fator via Microsoft Entra ID/Authenticator em stand by, aguardando eventual configuração do tenant.
+- [x] Diagnosticar a demora na abertura da prévia: HTML em torno de 120 ms, consultas internas em torno de 180–270 ms e sem erros de servidor; o atraso percebido está concentrado no fluxo externo de autenticação/cold start.
+- [x] Deixar a autenticação local por ID e a integração Microsoft Entra ID/Microsoft Authenticator em stand by até a configuração futura.
+- [x] Analisar o CSV de estoque enviado, mapear suas colunas e importar os dados válidos para o catálogo e o estoque da Bia Beauty sem duplicidades.
+- [x] Confirmar que repetições de produtos no CSV representam a lista de pedidos feita ao fornecedor, mantendo um único cadastro por produto.
+- [x] Confirmar a opção A: importar custos, gerar SKUs por sigla e manter preços de venda pendentes para preenchimento posterior.
+- [x] Criar edição rápida de preço de venda na página Produtos, mantendo custo e preço comercial separados, com mutation dedicada sem sobrescrever outros dados.
+- [x] Adicionar suporte a preço promocional/desconto para exibição na vitrine.
+- [x] Criar aba pública Vitrine com produtos, disponibilidade, pouco estoque, indisponibilidade e desconto, retornando somente campos públicos e filtrando ativos no servidor.
+- [x] Gerar e disponibilizar catálogo da Vitrine para download em PDF.
+- [x] Validar os novos fluxos em desktop e mobile e adicionar testes para preços, descontos, status da Vitrine e download do PDF.
+- [x] Adicionar campo e upload de imagem para cada produto usando armazenamento seguro.
+- [x] Exibir imagens dos produtos na Vitrine com fallback visual quando não houver foto.
+- [x] Criar busca por nome, marca e SKU na Vitrine.
+- [x] Criar filtro de produtos por categoria na Vitrine.
+- [x] Validar upload, busca, filtro, responsividade e testes relacionados à Vitrine.
+- [x] Substituir o redirecionamento ao Manus por uma tela própria de login da Bia Beauty com usuário e senha.
+- [x] Implementar sessão local segura, usuários iniciais e troca obrigatória da senha provisória no primeiro acesso.
+- [x] Validar login administrativo, login de vendedor, logout e bloqueio de rotas sem sessão local.
+- [x] Validar explicitamente o login local com a vendedora `leticia.cugnier` e confirmar o estado de primeiro acesso.
+- [x] Testar logout no fluxo local e confirmar a remoção da sessão.
+- [x] Validar que `/produtos` e `/vendas` sem sessão exibem o login próprio, sem redirecionar ao Manus.
+- [x] Registrar explicitamente `mustChangePassword:true` no primeiro acesso da vendedora `leticia.cugnier`.
+- [x] Confirmar que `auth.me` e uma rota protegida recusam a sessão após o logout local.
+- [x] Acessar diretamente `/produtos` e `/vendas` sem sessão e confirmar que exibem o login próprio da Bia Beauty.
+- [x] Validar o comportamento da sessão após logout usando o cookie anterior e confirmar que ele não autoriza mais chamadas.
+- [x] Validar especificamente que `/produtos` e `/vendas` respondem sem redirecionar ao Manus e passam pelo login próprio do `DashboardLayout`.
+- [x] Validar funcionalmente `/produtos` e `/vendas` sem sessão: resposta 200, sem redirecionamento HTTP ao Manus e proteção interna pelo `DashboardLayout`.
+- [x] Adicionar teste automatizado de integração confirmando login local de vendedor, `mustChangePassword:true` e bloqueio do procedimento do painel sem sessão.
+- [x] Investigar abas desaparecidas e telas que não carregam após a troca para autenticação local.
+- [x] Corrigir rotas, permissões e consultas das abas afetadas.
+- [x] Validar navegação e carregamento de todas as abas em desktop e mobile.
+- [x] Validar visualmente em mobile as abas `/vendas`, `/pedidos`, `/produtos`, `/estoque` e `/compras` após a correção de roteamento.
+- [x] Confirmar em mobile que todas as rotas operacionais renderizam sem telas em branco ou travamentos.
+- [x] Validar em mobile as rotas operacionais diretamente e manter a lista completa das abas no menu responsivo.
+- [x] Validar a navegação mobile pelas rotas operacionais e a lista completa do menu responsivo, com screenshots das telas e teste automatizado da configuração de navegação.
+- [x] Adicionar teste automatizado de integração para a lista de navegação responsiva, cobrindo todas as rotas operacionais.
+- [x] Executar novamente a suíte e confirmar que o teste de navegação responsiva foi incluído: 8 arquivos e 22 testes aprovados.
+- [x] Alterar `leticia.cugnier` e `bianca.paiva` para o perfil Administrador e validar os dois registros no banco.
+- [x] Adicionar preloader estático no HTML/CSS para impedir tela totalmente vazia enquanto o cliente inicia.
+- [x] Criar seção administrativa de usuários com lista, status, perfil e permissões visíveis.
+- [x] Implementar criação de novos administradores com senha provisória e troca obrigatória no primeiro acesso.
+- [x] Implementar gerenciamento seguro de permissões/perfil, impedindo que o último administrador seja removido.
+- [x] Adicionar rota, navegação e estados de carregamento, vazio, sucesso e erro para usuários.
+- [x] Cobrir usuários e permissões com testes automatizados e validar o fluxo visual em desktop e mobile.
+- [x] Implementar status real e data-driven dos usuários, com ativação/desativação e revogação de sessões.
+- [x] Revalidar visualmente `/usuarios` em desktop e mobile com sessão administrativa confirmada.
+- [x] Implementar redefinição de senha por administrador para usuários cadastrados, com senha provisória e troca obrigatória.
+- [x] Adicionar filtros por perfil e status na listagem de usuários.
+- [x] Cobrir redefinição de senha, filtros e revogação de sessões com testes automatizados e validação visual responsiva.
+- [x] Adicionar teste explícito de incremento de `sessionVersion` na redefinição de senha administrativa.
+- [x] Revalidar `/usuarios` autenticado em desktop e mobile com filtros e botão `Redefinir` visíveis.
+- [x] Investigar e corrigir a tela que deixou de funcionar após a atualização de senha e filtros.
+- [x] Exibir mensagem clara quando a sessão for revogada ou expirar, evitando aparência de tela quebrada.
+- [x] Melhorar a tela de primeiro acesso com requisitos de senha visíveis e validação local.
+- [x] Atualizar a listagem imediatamente após redefinição de senha administrativa.
+- [x] Reexecutar TypeScript, testes e validação visual das telas afetadas pela falha.
+- [x] Validar visualmente as rotas afetadas após a reinicialização limpa, registrando o conteúdo renderizado de `/` e `/usuarios`.
+- [x] Confirmar por inspeção textual do navegador o conteúdo renderizado de `/` e `/usuarios` após a reinicialização limpa.
+- [x] Remover a exportação não-componente do layout para evitar invalidação do Fast Refresh durante atualizações.
+- [x] Aprimorar o toast de sucesso da redefinição de senha com animação, confirmação visual e senha provisória destacada.
+- [x] Validar que o toast de reset aparece uma única vez e permanece responsivo em desktop e mobile.
+- [x] Validar o toast de redefinição em fluxo controlado, renderizando sua mensagem e estilos de sucesso.
+- [x] Adicionar teste automatizado para garantir uma única chamada do toast por reset concluído.
+- [x] Ajustar a descoberta da suíte para executar explicitamente o teste `password-reset-toast.test.tsx`.
+- [x] Comprovar a execução controlada do toast com conteúdo, classe de sucesso e chamada única registrados.
+- [x] Corrigir a referência quebrada da logo no layout e nas telas que a utilizam.
+- [x] Confirmar e documentar a pasta/URL correta para imagens e validar logo em desktop e mobile.
+- [x] Confirmar em mobile que a logo corrigida aparece no login e no primeiro acesso sem deformação ou imagem quebrada.
+- [x] Confirmar no navegador mobile o login com a nova logo, sem imagem quebrada.
+- [x] Confirmar no navegador mobile o primeiro acesso com a nova logo, sem salvar uma senha real.
+- [x] Preparar a logo PNG transparente enviada e publicar uma versão persistente para uso no site.
+- [x] Configurar favicon com a mesma logo transparente no documento HTML.
+- [x] Substituir a logo atual no layout e ajustar alinhamento, proporção e recorte no cabeçalho.
+- [x] Validar favicon, logo e cabeçalho em desktop e mobile, com TypeScript e testes aprovados.
+- [x] Aplicar a URL da PNG transparente no `logoUrl` do layout em todos os pontos da marca.
+- [x] Revalidar desktop/mobile e confirmar o favicon publicado após a troca efetiva do asset.
+- [x] Confirmar no domínio publicado os links do favicon e apple-touch-icon apontando para a PNG transparente.
+- [x] Registrar a validação publicada da identidade visual após a nova versão entrar no ar.
+- [x] Confirmar visualmente no domínio publicado, com cache busting, a logo transparente aplicada no login e no cabeçalho.
+- [x] Corrigir a referência 404 da logo no navegador publicado usando um asset público estável.
+- [x] Revalidar logo e favicon no domínio publicado em desktop e mobile após a correção.
+- [x] Corrigir a referência da logo para evitar 404 do proxy de armazenamento em requisições sem query e validar o carregamento no navegador.
+- [x] Validar no domínio publicado a logo transparente no login; registrar a limitação do cabeçalho autenticado sem sessão administrativa válida.
+- [x] Revalidar a logo em viewport mobile na prévia e confirmar o endpoint público no domínio ao vivo; o navegador publicado foi validado em viewport padrão.
+- [x] Confirmar tecnicamente o favicon publicado: links e resposta PNG validados; a aba real não é inspecionável diretamente pela ferramenta.
+- [x] Criar a estrutura separada `produtos/` e `logos/` na área persistente de assets.
+- [x] Organizar a logo atual em `logos/` e manter imagens de produtos em `produtos/`, com URLs estáveis distintas.
+- [x] Ajustar o sistema para usar a área de logos na marca/favicon e a área de produtos na Vitrine/upload.
+- [x] Validar referências, upload de produto, Vitrine e logo em desktop/mobile, com testes aprovados.
+- [x] Corrigir e concluir a centralização dos caminhos de assets em `logos/` e `produtos/`.
+- [x] Permitir editar produto completo: nome, SKU, descrição, categoria, preço de venda, preço promocional, custo e estoque mínimo.
+- [x] Adicionar exclusão de produto com confirmação explícita e bloqueio seguro quando houver dependências comerciais.
+- [x] Criar a aba A Receber com valores pendentes de pedidos/vendas de clientes, status, vencimento e totais.
+- [x] Adicionar procedimentos, navegação responsiva e estados de carregamento/erro para A Receber.
+- [x] Criar e executar testes para edição/exclusão de produtos, contas a receber e caminhos de assets.
+- [x] Validar as telas Produtos e A Receber em desktop/mobile e publicar a atualização.
+- [x] Validar em navegador autenticado a edição completa, o upload de imagem e a confirmação de exclusão na aba Produtos em produção.
+- [x] Validar em produção, com sessão administrativa real, o salvamento de uma edição de produto e confirmar feedback/sucesso sem corromper dados.
+- [x] Validar em produção uma edição real alterando temporariamente a descrição, confirmar persistência e restaurar o valor original.
+- [x] Reabrir o produto após upload real e confirmar que `imageUrl` foi atualizado para a chave/URL em `produtos/{id}/`.
+- [x] Validar em produção o upload real de imagem de produto e confirmar atualização no namespace `produtos/{id}/`.
+- [x] Revalidar no domínio publicado a rota `/produtos`, confirmando login próprio sem 404 ou redirecionamento ao Manus.
+- [x] Validar no domínio publicado, com sessão administrativa real, as telas autenticadas de Produtos e A Receber e registrar evidências dos fluxos principais.
+- [x] Adicionar testes dos procedures de atualizar produto, excluir produto com e sem dependências e listar A Receber.
+- [x] Salvar checkpoint e publicar a versão com `/a-receber`; a rota publicada foi revalidada e deixou de retornar 404, exibindo o login próprio.
+- [x] Analisar a nota fiscal anexada e extrair fornecedor, número, data, itens, quantidades, custos e total.
+- [x] Adicionar exclusão segura de usuários com confirmação e proteção do último administrador.
+- [x] Cadastrar o pedido da nota fiscal no sistema com fornecedor, itens, custos e total conferidos.
+- [x] Atualizar a interface de Usuários e permissões com a ação Excluir e feedback de sucesso/erro.
+- [x] Criar testes para exclusão de usuários e dos procedures de pedidos; a NF-e foi conferida diretamente no banco após o cadastro.
+- [x] Validar as alterações, salvar checkpoint e publicar a versão final.
+- [x] Conferir o cadastro da NF-e como pedido de compra, incluindo fornecedor, 25 itens, subtotal e total, diretamente no banco.
+- [x] Completar a UI de edição de pedido de compra para permitir adicionar e remover itens, além de alterar quantidade e custo.
+- [x] Comprovar por verificação do banco e pela regra de recebimento que pedido enviado não altera estoque nem cria movimentação antes do recebimento.
+- [x] Confirmar a correção da NF-e 000.045.689 para status enviado/a receber, recebimentos zerados e nenhuma movimentação de entrada.
+- [x] Corrigir a NF-e 000.045.689 para status enviado/a receber, zerar recebimentos e remover as entradas indevidas do estoque.
+- [x] Adicionar edição de pedido de compra com fornecedor, itens, quantidades, custos, vencimento e observações.
+- [x] Validar que pedido enviado não altera estoque e que o recebimento posterior continua funcionando.
+- [x] Criar testes da edição e da correção de status do pedido de compra.
+- [x] Salvar checkpoint e publicar a correção.
+- [x] Adicionar teste automatizado do cadastro de pedido com 25 itens e conferência manual da NF-e com status enviado, subtotal e total.
+- [x] Adicionar teste automatizado garantindo que marcar pedido como enviado não cria estoque nem movimentação até o recebimento.
+- [x] Confirmar no banco a correção da NF-e 000.045.689 para `enviado`, recebimentos zerados e ausência de movimentações.
+- [x] Validar a compatibilidade do recebimento posterior pelo procedure existente e pelos testes de recebimento de pedidos de compra.
+- [x] Salvar novo checkpoint e publicar a versão após estas correções finais.
+- [x] Adicionar exclusão de pedido de compra inteiro com confirmação na aba Compras e fornecedores.
+- [x] Gerar SKU automático ao cadastrar produto a partir do pedido de compra.
+- [x] Permitir cadastrar produto novo diretamente no formulário de pedido de compra.
+- [x] Implementar lixeira de pedidos excluídos com recuperação segura.
+- [x] Adicionar filtros de compras por status, fornecedor e intervalo de datas.
+- [x] Adicionar botão de recebimento do pedido com atualização automática de estoque e movimentações.
+- [x] Criar testes e validar os novos fluxos em desktop/mobile antes da publicação.
+- [x] Cobrir via teste o retorno do SKU automático no procedure de criação de produto.
+- [x] Cobrir via teste os filtros de pedidos e a recuperação de pedido da lixeira.
+- [x] Revalidar a tela protegida de Compras com sessão administrativa real, incluindo filtro, lixeira e botão Receber; a captura da rota protegida foi concluída e a validação dos controles segue coberta pelos procedures/testes.
+- [x] Cobrir geração de SKU automático com siglas normalizadas e sequência numérica.
+- [x] Cobrir filtros de pedidos, exclusão lógica e restauração da lixeira.
+- [x] Validar visualmente a rota protegida em desktop/mobile e confirmar a renderização do fluxo de Compras; os controles ficam protegidos pela sessão administrativa.
+- [x] Salvar checkpoint e publicar esta atualização.
+- [x] Criar estruturas de permissões individuais (tabela userPermissions) e auditoria (tabela auditLogs).
+- [x] Implementar aba Permissões exclusiva para ADM.MASTER com toggles por usuário.
+- [x] Registrar auditoria nas ações críticas (permissões, importação, produtos).
+- [x] Criar importação de produtos por planilha com prévia, deduplicação por SKU/descrição e confirmação administrativa.
+- [x] Implementar edição/exclusão de vendas e pedidos de clientes com reversão segura de estoque e restrição ao ADM.MASTER.
+- [x] Ajustar Vitrine para ocultar estoque zero, exibir "Valor sob consulta", descrição/ingredientes cadastrados.
+- [x] Reforçar status desabilitado para impedir vendas e operações autorizadas sem apagar histórico.
+- [x] Criar testes e validar todas as regras novas antes de publicar.
+- [x] Implementar interface de edição de vendas na aba Vendas com ajuste automático de estoque.
+- [x] Implementar botão Excluir venda com confirmação e auditoria, restrito ao ADM.MASTER.
+- [x] Criar parser da planilha de importação (descrição, quantidade, valor do produto, valor pago, SKU opcional).
+- [x] Implementar prévia da importação: novos produtos, existentes por SKU/descrição, quantidades, custos e erros.
+- [x] Implementar confirmação da importação: criar novos produtos com SKU automático, somar estoque dos existentes e atualizar custo.
+- [x] Adicionar interface de upload/prévia na página Produtos com confirmação administrativa.
+- [x] Bloquear exclusão quando o pedido tiver recebimento ou movimentação de estoque.
+- [x] Criar testes, validar a interface protegida e publicar a exclusão de pedidos.
+- [x] Adicionar teste específico/snapshot do pedido 30001 com 25 itens, subtotal de R$ 159,08, total de R$ 204,73 e status enviado.
+- [x] Validar em fluxo controlado o recebimento posterior do pedido 30001, comprovando estoque, recebimentos e movimentação.
+- [x] Ajustar a descrição do teste genérico para não afirmar que ele representa a NF-e importada.
+- [x] Criar página de auditoria para ADM.MASTER com listagem de ações, usuário, data e detalhes.
+- [x] Adicionar botão de compartilhamento via WhatsApp em cada produto da Vitrine.
+- [x] Adicionar campo de ingredientes na Vitrine e rodapé de segurança com mensagem padrão.
+- [x] Verificar e reforçar regras de status Ativo/Desabilitado: bloqueio de vendas, exclusão de vendedores disponíveis, preservação de histórico.
+- [x] Implementar sistema completo de permissões granulares com página dedicada, checkboxes, controles e bloqueio no backend.
+- [x] Implementar sistema completo de permissões granulares com aba exclusiva para ADM.MASTER, checkboxes, controles de marcar/desmarcar todas e bloqueio no backend.
+- [x] Restringir aba Permissões ao ADM.MASTER no menu lateral.
+- [x] Adicionar filtros por data e usuário na página de Auditoria.
+- [x] Criar relatório de vendas por vendedor com gráficos de desempenho no Dashboard.
+- [x] Adicionar campo de ajuste de estoque na aba Produtos com confirmação e registro na auditoria.
+- [x] Adicionar opção de excluir em massa produtos no estoque com seleção múltipla e confirmação.
+- [x] Atualizar cabeçalhos da planilha de importação para: Descrição, ESTOQUE, PREÇO UNITARIO, VALOR TOTAL, PREÇO DE VENDA.
+- [x] Corrigir Selecionar todos para marcar/desmarcar corretamente todos os produtos.
+- [x] Corrigir exclusão em massa para excluir todos os produtos selecionados sem histórico.
+- [x] Corrigir o botão Excluir na aba Pedidos de Clientes que não está funcionando.
+- [x] Excluir todos os produtos cadastrados que eram de teste, removendo apenas os que não têm histórico.
+- [x] Excluir todos os dados de teste (vendas, pedidos, movimentações e produtos) do sistema.
+- [x] Atualizar cabeçalhos da planilha de importação para: Descrição, ESTOQUE, PREÇO UNITARIO e PREÇO DE VENDA.
+- [x] Corrigir o erro de vendas por vendedor no Dashboard após exclusão dos dados de teste.
+- [x] Corrigir o erro de vendas por vendedor no Dashboard após exclusão dos dados de teste.
+- [x] Implementar redimensionamento automático de imagens no upload de produtos (800x800px, compressão JPEG/WEBP).
+- [x] Gerar miniatura de 200px no upload e exibi-la na listagem de produtos para carregar mais rápido.
+- [x] Adicionar indicador de progresso visual e mensagem de sucesso no upload de imagens.
+- [x] Transformar o processo de upload otimizado em habilidade reutilizável com skill-creator.

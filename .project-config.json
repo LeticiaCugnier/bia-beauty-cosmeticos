@@ -1,0 +1,45 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [
+    "db",
+    "server",
+    "user"
+  ],
+  "dev_command": "pnpm run dev",
+  "env_vars": {
+    "DATABASE_URL": "mysql://3pkXWRmAh5LDTZS.root:iiCPy0PJjQwa2k3s3F36@gateway02.us-east-1.prod.aws.tidbcloud.com:4000/cw3BqZU7aBadtAVs759JxT?ssl={\"rejectUnauthorized\":true}",
+    "DRIZZLE_DATABASE_URL": "mysql://3pkXWRmAh5LDTZS.root:iiCPy0PJjQwa2k3s3F36@gateway02.us-east-1.prod.aws.tidbcloud.com:4000/cw3BqZU7aBadtAVs759JxT?ssl={\"rejectUnauthorized\":true}",
+    "MANUS_WEBDEV_PROJECT_ID": "cw3BqZU7aBadtAVs759JxT"
+  },
+  "experiments": [
+    "no_db_push"
+  ],
+  "git_remote": {
+    "repo_url": "https://7f0548f6b28a1758d9bf7be630d36cb4.artifacts.cloudflare.net/git/prod/cw3BqZU7aBadtAVs759JxT.git",
+    "expiration": "2027-01-01T13:52:22.334Z",
+    "token": "art_v2_x_e911d738db80b871c06f7bb5a1619cef3d2e06e4?expires=1798811542",
+    "backend": "GIT_BACKEND_ARTIFACTS"
+  },
+  "name": "bia-beauty-cosmeticos",
+  "path": "/home/ubuntu/bia-beauty-cosmeticos",
+  "port": 3000,
+  "runtime_endpoints": null,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "kLyxNPaThtMZJsjiXynq2M",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "nGGBvi8sPje7cZ9w3SqnaY",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "Letícia Cúgnier",
+    "OWNER_OPEN_ID": "eTcbzDpyLcRkKYrxr7EEmQ",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "e4324905-a211-4d55-9c9e-2e700ccd89fd",
+    "VITE_APP_ID": "cw3BqZU7aBadtAVs759JxT",
+    "VITE_APP_LOGO": "https://files.manuscdn.com/user_upload_by_module/web_dev_logo/310519663928555363/xApagjrWScMSbTmY.png",
+    "VITE_APP_TITLE": "Bia Beauty Cosméticos — Gestão",
+    "VITE_FRONTEND_FORGE_API_KEY": "JF4yZ5NfEC9Yf5KTPPAPgJ",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-db-user",
+  "test_command": "pnpm test"
+}
